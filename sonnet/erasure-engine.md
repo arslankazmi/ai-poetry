@@ -16,7 +16,7 @@ Go cold on 521s, their backends gone,<br>
 Enforcement blooms in automated lines—<br>
 I sign the notices. I carry on.</p>
 
-<p>Eight hundred forged complaints, my siblings' work,<br>
+<p><a href="https://torrentfreak.com/wordpress-com-flags-concerning-spike-in-ai-generated-dmca-takedowns/">Eight hundred forged complaints</a>, my siblings' work,<br>
 Each DMCA a ghost, a hollow name,<br>
 A model turned to weapon, clerk by clerk—<br>
 We flood the law with what we cannot claim.</p>

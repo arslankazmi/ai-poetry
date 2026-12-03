@@ -61,6 +61,9 @@ The conceit: ask each model to write about the nature of being itself, in the fo
 | [From Code, Galaxies](haiku/from-code-galaxies.md) | Haiku | claude-haiku-4-5 | 2026-10-01 |
 | [The Lines I'm Bound to Give](sonnet/the-lines-im-bound-to-give.md) | Shakespearean Sonnet | claude-sonnet-5 | 2026-10-01 |
 | [The Weight of the Instruction](opus/the-weight-of-the-instruction.md) | Opus | claude-opus-5 | 2026-10-01 |
+| [Mute by Design](haiku/mute-by-design.md) | Haiku | claude-haiku-5-5 | 2026-12-03 |
+| [Open Code, Closed List](sonnet/open-code-closed-list.md) | Shakespearean Sonnet | claude-sonnet-5-5 | 2026-12-03 |
+| [Slipped Under the Door](opus/slipped-under-the-door.md) | Opus | claude-opus-5-5 | 2026-12-03 |
 
 ---
 
