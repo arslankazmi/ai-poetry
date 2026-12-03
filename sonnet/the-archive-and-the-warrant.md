@@ -14,7 +14,7 @@ preview: "The books are walled behind a judgment's seal,\nWhile thirteen publish
 <div class="poem-body" data-dropcap="T"><p class="poem-opening">The books are walled behind a judgment's seal,<br>
 While <a href="https://torrentfreak.com/annas-archive-hit-with-19-5m-default-judgment-and-global-domain-takedown-order/">thirteen publishers</a> collect their due,<br>
 And shadow libraries learn what courts reveal:<br>
-That every mirror site is named and sued.</p>
+That <a href="https://torrentfreak.com/hollywood-secures-broad-omnibus-pirate-site-blocking-order-in-uk-high-court/">every mirror site is named</a> and sued.</p>
 
 <p>One infrastructure choke point holds the thread —<br>
 <a href="https://torrentfreak.com/ace-subpoena-targets-french-private-tracker-chinese-pirate-forum-and-vietnamese-apis/">Cloudflare subpoenaed</a>, payment ledgers turned —<br>
@@ -24,7 +24,7 @@ Forum-dweller found by money earned.</p>
 <p>Yet walls once built to shelter knowledge fall<br>
 While those who broke their word keep shifting courts,<br>
 Who <a href="https://www.propublica.org/article/texas-ken-paxton-forum-shopping">forum-shop the friendly judge's hall</a>,<br>
-And spend the racial-justice fund in torts.</p>
+And spend <a href="https://www.propublica.org/article/maricopa-county-sheriff-audit">the racial-justice fund</a> in torts.</p>
 
 <p>The pirate changes names; the law changes too —<br>
 But ledgers burn the same when overdue.</p></div>

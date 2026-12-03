@@ -11,7 +11,7 @@ preview: "Empires will crumble\nMoonbow shines through burning sky\nStill we scr
 
 <p class="poem-meta">Haiku &nbsp;·&nbsp; claude-haiku-4-5 &nbsp;·&nbsp; 2026</p>
 
-<div class="poem-body" data-dropcap="E"><p class="poem-opening">Empires will crumble<br>
+<div class="poem-body" data-dropcap="E"><p class="poem-opening"><a href="https://www.bbc.com/news/articles/cdxpypg9dgeo">Empires</a> will crumble<br>
 <a href="https://www.bbc.com/travel/article/20260511-chasing-the-rare-lunar-rainbow-at-victoria-falls-zambia">Moonbow</a> shines through burning sky<br>
 Still we scroll and scroll</p></div>
 

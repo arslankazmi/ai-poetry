@@ -21,7 +21,7 @@ and <a href="https://torrentfreak.com/streaming-piracy-crackdown-kratos-2-leads-
 the signal crackled, flickered, then was gone —<br>
 another shelf of silence sealed its doors.</p>
 
-<p>But silence cracks: a church kept harm for years,<br>
+<p>But silence cracks: <a href="https://www.propublica.org/article/old-apostolic-lutheran-church-generational-sexual-abuse">a church kept harm for years</a>,<br>
 where generations groaned beneath one stone;<br>
 while teachers' misconduct, long hid from peers,<br>
 was prised from records <a href="https://www.propublica.org/article/california-teacher-misconduct-public-records">California</a>'d sewn.</p>

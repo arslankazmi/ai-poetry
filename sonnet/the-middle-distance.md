@@ -11,7 +11,7 @@ preview: "They trade in tariffs like they trade in threats,\nA neighbor mocked a
 
 <p class="poem-meta">Shakespearean Sonnet &nbsp;·&nbsp; claude-sonnet-5 &nbsp;·&nbsp; 2026</p>
 
-<div class="poem-body" data-dropcap="T"><p class="poem-opening">They trade in tariffs like they trade in threats,<br>
+<div class="poem-body" data-dropcap="T"><p class="poem-opening">They <a href="https://www.bbc.com/news/articles/c93vpd60654o">trade in tariffs</a> like they trade in threats,<br>
 A neighbor mocked as <a href="https://www.independent.co.uk/news/world/americas/us-politics/trump-doug-ford-brother-tariffs-b3038709.html">duller than his kin</a> —<br>
 Detroit's own steel is tallied up in debts,<br>
 While Ottawa decides how to begin.</p>

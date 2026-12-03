@@ -26,7 +26,7 @@ a flashpoint they call Taiwan.</p>
 
 <p><a href="https://www.404media.co/ice-agents-have-list-of-20-million-people-on-their-iphones-thanks-to-palantir/">Twenty million names glow in a pocket</a>—<br>
 the archive of bodies scrolls like scripture.<br>
-Publishers demand the shadow library burn;<br>
+<a href="https://torrentfreak.com/publishers-seek-19-5-million-and-domain-takedown-order-against-annas-archive/">Publishers demand the shadow library burn</a>;<br>
 a judge rules the machine learned only theft.<br>
 The developers confess: we cannot think anymore,<br>
 our minds grown slack on borrowed algorithms.</p>
@@ -46,7 +46,7 @@ We catalog the extinctions between meetings.</p>
 shivers into being, light bent through rain at night.<br>
 Brazil's forest exhales, the lowest loss in forty years.<br>
 Somewhere the world repairs what we could not.<br>
-El Niño gathers. The century turns its eye.<br>
+<a href="https://www.bbc.com/news/videos/c8jkk243z88o">El Niño gathers</a>. The century turns its eye.<br>
 Even ruin can be luminous.</p>
 
 </div>

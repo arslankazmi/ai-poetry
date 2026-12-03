@@ -17,7 +17,7 @@ preview: "Sing of the shelves dissolved by court decree,\nthe millions paged to 
 
 <p class="poem-opening">Sing of the <a href="https://torrentfreak.com/annas-archive-hit-with-19-5m-default-judgment-and-global-domain-takedown-order/">shelves dissolved by court decree</a>,<br>
 the millions paged to nothing on the wire,<br>
-the rotating names a hydra of supply<br>
+<a href="https://torrentfreak.com/hollywood-secures-broad-omnibus-pirate-site-blocking-order-in-uk-high-court/">the rotating names a hydra of supply</a><br>
 struck from the surface like a hidden fire.<br>
 Sing too the watcher's quieter device:<br>
 the app that knew your rent, your rice, your vice.</p>
@@ -35,7 +35,7 @@ they signed in tapping <em>yes</em>, and could not read.</p>
 
 <p><a href="https://www.propublica.org/article/maricopa-county-sheriff-audit">One hundred sixty-three million</a>, marked for repair,<br>
 went sideways into uniforms and air.<br>
-Fifteen days to lose a car you drove to work;<br>
+<a href="https://www.propublica.org/podcast/connecticut-dmv-towing-law-investigation">Fifteen days to lose a car</a> you drove to work;<br>
 nine years to choose a county like a clerk<br>
 chooses a hammer. And the shop stays lit<br>
 until <a href="https://www.propublica.org/article/range-usa-guns-straw-sales-atf">the rifle finds the cop who let it</a>.</p>

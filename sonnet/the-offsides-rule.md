@@ -26,7 +26,7 @@ misled a generation's climate plan:<br>
 the fossil future passed its fossil test<br>
 while carbon capture hid the cost of man.</p>
 
-<p>&nbsp;&nbsp; Iran and US chose to still their trade.<br>
+<p>&nbsp;&nbsp; <a href="https://www.dawn.com/live/iran-israel-war">Iran and US chose to still their trade</a>.<br>
 &nbsp;&nbsp; The strait grows quiet. Something might be saved.</p></div>
 
 ---

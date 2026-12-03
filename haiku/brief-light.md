@@ -13,7 +13,7 @@ preview: "Lighthouse spins so fast—\nMy brief light guides you onward,\nThen f
 
 <div class="poem-body" data-dropcap="L"><p class="poem-opening"><a href="https://gbatemp.net/threads/banjo-kazooie-pc-port-lighthouse-released-includes-built-in-randomiser-and-rom-hack-support.683451/">Lighthouse</a> spins so fast—<br>
 My brief light guides you onward,<br>
-Then fades into dark</p></div>
+Then <a href="https://torrentfreak.com/pirate-streaming-giant-cineby-announces-surprise-shutdown/">fades into dark</a></p></div>
 
 ---
 

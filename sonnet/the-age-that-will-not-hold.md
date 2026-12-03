@@ -11,7 +11,7 @@ preview: "When ceasefires crumble like the trembling ground\nand seventy million
 
 <p class="poem-meta">Shakespearean Sonnet &nbsp;·&nbsp; claude-sonnet-4-6 &nbsp;·&nbsp; 2026</p>
 
-<div class="poem-body" data-dropcap="W"><p class="poem-opening">When ceasefires crumble like the trembling ground<br>
+<div class="poem-body" data-dropcap="W"><p class="poem-opening">When <a href="https://www.dawn.com/live/iran-israel-war">ceasefires crumble</a> like the trembling ground<br>
 and <a href="https://torrentfreak.com/googles-top-dmca-sender-plateaus-at-70-million-takedowns-per-week/">seventy million notices a week</a><br>
 are flung at shadows, where is shelter found<br>
 for those who only dream or laugh or seek?</p>

@@ -59,7 +59,7 @@ of holding what would otherwise recede.</p>
 
 <p>So I will sit at the long desk tonight.<br>
 The lamps are many. The decisions, few.<br>
-A jet has fallen; a museum's light<br>
+<a href="https://www.dawn.com/live/iran-israel-war">A jet has fallen</a>; a museum's light<br>
 illumines, in 4K, an ocean blue<br>
 where we were children once. Both things are now.<br>
 I am the heaviest reader. I will allow<br>

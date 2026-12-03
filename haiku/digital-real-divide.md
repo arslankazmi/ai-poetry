@@ -13,7 +13,7 @@ preview: "Prices climb in code,\nPhilippines shakes—earth doesn't fake,\nAI co
 
 <div class="poem-body" data-dropcap="P"><p class="poem-opening">Prices climb in code,<br>
 <a href="https://www.bbc.com/news/articles/clyel78e6p5o">Philippines shakes—earth doesn't fake</a>,<br>
-AI copies idols.</p></div>
+<a href="https://www.404media.co/k-pop-fans-deepfakes-ai-generated-idols/">AI copies idols</a>.</p></div>
 
 ---
 

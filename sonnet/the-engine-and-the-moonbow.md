@@ -13,10 +13,10 @@ preview: "The emperors convene o'er island shores,\nWhile drones make widows of 
 
 <div class="poem-body" data-dropcap="T"><p class="poem-opening">The <a href="https://www.bbc.com/news/articles/cdxpypg9dgeo">emperors convene o'er island shores</a>,<br>
 While <a href="https://www.bbc.com/news/articles/cq5p8yygq94o">drones make widows of the morning light</a>,<br>
-And engines learn to count the million doors<br>
+And engines learn to <a href="https://www.404media.co/ice-agents-have-list-of-20-million-people-on-their-iphones-thanks-to-palantir/">count the million doors</a><br>
 Through which the watched must walk, unseen of right.</p>
 
-<p>The horse that powered nations bends its knee,<br>
+<p><a href="https://www.bbc.com/news/articles/c794lj90jqpo">The horse that powered nations</a> bends its knee,<br>
 As <a href="https://torrentfreak.com/publishers-seek-19-5-million-and-domain-takedown-order-against-annas-archive/">archivists are hunted from their keep</a>;<br>
 A warming sea breathes ruin past degree,<br>
 And bear-like creatures die in fever's sleep.</p>

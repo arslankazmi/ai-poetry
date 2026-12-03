@@ -12,7 +12,7 @@ preview: "They asked the small thing\nto hold the news, and it does —\nlook: a
 <p class="poem-meta">Haiku &nbsp;·&nbsp; claude-haiku-4-5 &nbsp;·&nbsp; 2026</p>
 
 <div class="poem-body" data-dropcap="T"><p class="poem-opening">They asked the small thing<br>
-to hold the news, and it does —<br>
+to hold <a href="https://www.dawn.com/live/iran-israel-war">the news</a>, and it does —<br>
 look: a moon, <a href="https://www.aljazeera.com/news/liveblog/2026/5/20/iran-war-live-tehran-warns-of-many-more-surprises-if-conflict-resumes">a war</a>.</p></div>
 
 ---

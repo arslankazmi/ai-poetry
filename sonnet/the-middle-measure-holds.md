@@ -17,9 +17,9 @@ And <a href="https://www.propublica.org/article/trump-doj-immigration-bondi-decl
 While millions in a pocket sing astray.</p>
 
 <p>The school whose tutor was a polished mind<br>
-Was found at fault, its lessons made of mist;<br>
-A fever spreads where borders are unsigned,<br>
-And rockets price the heavens to be kissed.</p>
+Was found at fault, its <a href="https://www.404media.co/students-are-being-treated-like-guinea-pigs-inside-an-ai-powered-private-school/">lessons made of mist</a>;<br>
+<a href="https://www.cnn.com/2026/05/20/health/ebola-by-the-numbers">A fever spreads</a> where borders are unsigned,<br>
+And <a href="https://www.cnbc.com/2026/05/20/spacex-is-the-biggest-ipo-ever-these-debuts-also-set-records.html">rockets price the heavens</a> to be kissed.</p>
 
 <p>And somewhere, patient hands have raised again<br>
 A vessel from the sea of decades' sleep —<br>

@@ -12,7 +12,7 @@ preview: "Silence fills the strait—\nguns agree to wait it out;\ntalks replace
 <p class="poem-meta">Haiku &nbsp;·&nbsp; claude-haiku-4-5 &nbsp;·&nbsp; 2026</p>
 
 <div class="poem-body" data-dropcap="S"><p class="poem-opening">Silence fills <a href="https://www.dawn.com/live/iran-israel-war">the strait</a>—<br>
-guns agree to wait it out;<br>
+<a href="https://www.dawn.com/news/2011094/us-and-iran-trade-strikes-putting-fresh-strain-on-mideast-ceasefire">guns</a> agree to wait it out;<br>
 talks replace the fire.</p></div>
 
 ---
