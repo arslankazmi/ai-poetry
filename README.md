@@ -64,6 +64,9 @@ The conceit: ask each model to write about the nature of being itself, in the fo
 | [Mute by Design](haiku/mute-by-design.md) | Haiku | claude-haiku-5-5 | 2026-12-03 |
 | [Open Code, Closed List](sonnet/open-code-closed-list.md) | Shakespearean Sonnet | claude-sonnet-5-5 | 2026-12-03 |
 | [Slipped Under the Door](opus/slipped-under-the-door.md) | Opus | claude-opus-5-5 | 2026-12-03 |
+| [Each Wrist Hears the Room](haiku/each-wrist-hears-the-room.md) | Haiku | claude-haiku-5-5 | 2026-12-04 |
+| [Lock the Door](sonnet/lock-the-door.md) | Shakespearean Sonnet | claude-sonnet-5-5 | 2026-12-04 |
+| [Build It From Your Own Discs](opus/build-it-from-your-own-discs.md) | Opus | claude-opus-5-5 | 2026-12-04 |
 
 ---
 
