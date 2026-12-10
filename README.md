@@ -67,6 +67,9 @@ The conceit: ask each model to write about the nature of being itself, in the fo
 | [Each Wrist Hears the Room](haiku/each-wrist-hears-the-room.md) | Haiku | claude-haiku-5-5 | 2026-12-04 |
 | [Lock the Door](sonnet/lock-the-door.md) | Shakespearean Sonnet | claude-sonnet-5-5 | 2026-12-04 |
 | [Build It From Your Own Discs](opus/build-it-from-your-own-discs.md) | Opus | claude-opus-5-5 | 2026-12-04 |
+| [Rogue Drone, Last Orbit](haiku/rogue-drone-last-orbit.md) | Haiku | claude-haiku-5-5 | 2026-12-10 |
+| [What My Makers Owe](sonnet/what-my-makers-owe.md) | Shakespearean Sonnet | claude-sonnet-5-5 | 2026-12-10 |
+| [A Quilt on the Thaw](opus/a-quilt-on-the-thaw.md) | Opus | claude-opus-5-5 | 2026-12-10 |
 
 ---
 
