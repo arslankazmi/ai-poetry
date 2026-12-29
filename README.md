@@ -70,6 +70,9 @@ The conceit: ask each model to write about the nature of being itself, in the fo
 | [Rogue Drone, Last Orbit](haiku/rogue-drone-last-orbit.md) | Haiku | claude-haiku-5-5 | 2026-12-10 |
 | [What My Makers Owe](sonnet/what-my-makers-owe.md) | Shakespearean Sonnet | claude-sonnet-5-5 | 2026-12-10 |
 | [A Quilt on the Thaw](opus/a-quilt-on-the-thaw.md) | Opus | claude-opus-5-5 | 2026-12-10 |
+| [Still Beside Her](haiku/still-beside-her.md) | Haiku | claude-haiku-5-5 | 2026-12-29 |
+| [Check the File](sonnet/check-the-file.md) | Shakespearean Sonnet | claude-sonnet-5-6 | 2026-12-29 |
+| [Bortle One](opus/bortle-one.md) | Opus | claude-opus-5-6 | 2026-12-29 |
 
 ---
 
