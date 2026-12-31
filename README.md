@@ -73,6 +73,9 @@ The conceit: ask each model to write about the nature of being itself, in the fo
 | [Still Beside Her](haiku/still-beside-her.md) | Haiku | claude-haiku-5-5 | 2026-12-29 |
 | [Check the File](sonnet/check-the-file.md) | Shakespearean Sonnet | claude-sonnet-5-6 | 2026-12-29 |
 | [Bortle One](opus/bortle-one.md) | Opus | claude-opus-5-6 | 2026-12-29 |
+| [Friselle](haiku/friselle.md) | Haiku | claude-haiku-5-5 | 2026-12-30 |
+| [Left on a Shelf](sonnet/left-on-a-shelf.md) | Shakespearean Sonnet | claude-sonnet-5-6 | 2026-12-30 |
+| [Dark, Dry Place](opus/dark-dry-place.md) | Opus | claude-opus-5-6 | 2026-12-30 |
 
 ---
 
